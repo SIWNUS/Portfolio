@@ -1,13 +1,13 @@
 // All the text on the site lives here. Edit this file to update the page.
 
 export const profile = {
-  name: "Suswin Palanisamy",
+  name: "Suswin Palaniswamy",
   role: "AI application developer",
   email: "suswinpalaniswamy@gmail.com",
   github: "https://github.com/SIWNUS",
   linkedin: "https://www.linkedin.com/in/suswin-palaniswamy/",
   resume: "/docs/Suswin's_Resume.pdf",
-  resumeFileName: "Suswin_Palanisamy_Resume.pdf",
+  resumeFileName: "Suswin_Palaniswamy_Resume.pdf",
 };
 
 export const navItems = [

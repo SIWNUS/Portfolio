@@ -1,4 +1,4 @@
-# Suswin Palanisamy, portfolio
+# Suswin Palaniswamy, portfolio
 
 Source for [suswin-portfolio.netlify.app](https://suswin-portfolio.netlify.app/). A static site built with React, Vite and Tailwind CSS. There is no backend.
 
