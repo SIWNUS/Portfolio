@@ -1,18 +1,10 @@
 import { useEffect, useState } from "react";
 
-const THEME_KEY = "suswin-portfolio-theme";
+const THEME_KEY = "suswin-theme";
 
+// index.html has already picked the theme: the saved choice, or light.
 function getInitialTheme() {
-  if (typeof window === "undefined") {
-    return "dark";
-  }
-
-  const storedTheme = window.localStorage.getItem(THEME_KEY);
-  if (storedTheme === "dark" || storedTheme === "light") {
-    return storedTheme;
-  }
-
-  return "dark";
+  return document.documentElement.dataset.theme || "light";
 }
 
 export function useTheme() {
@@ -20,12 +12,12 @@ export function useTheme() {
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    document.documentElement.classList.toggle("dark", theme === "dark");
-    window.localStorage.setItem(THEME_KEY, theme);
   }, [theme]);
 
   const toggleTheme = () => {
-    setTheme((currentTheme) => (currentTheme === "dark" ? "light" : "dark"));
+    const next = theme === "dark" ? "light" : "dark";
+    window.localStorage.setItem(THEME_KEY, next);
+    setTheme(next);
   };
 
   return { theme, toggleTheme };

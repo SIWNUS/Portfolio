@@ -1,124 +1,320 @@
+// All the text on the site lives here. Edit this file to update the page.
+
 export const profile = {
   name: "Suswin Palanisamy",
-  title: "Software Developer | ERP Systems | Backend | Linux",
-  tagline: "Building systems that power real-world operations",
-  location: "Tamil Nadu, India",
-  email: "suswinpalanswamy@gmail.com",
+  role: "AI application developer",
+  email: "suswinpalaniswamy@gmail.com",
   github: "https://github.com/SIWNUS",
   linkedin: "https://www.linkedin.com/in/suswin-palaniswamy/",
-  summary:
-    "Software developer focused on ERP delivery, backend systems, Linux operations, and practical engineering improvements that make production teams more reliable and effective.",
+  resume: "/docs/Suswin's_Resume.pdf",
+  resumeFileName: "Suswin_Palanisamy_Resume.pdf",
 };
 
 export const navItems = [
-  { id: "about", label: "About" },
+  { id: "konvo", label: "Konvo" },
+  { id: "migration", label: "ERP migration" },
+  { id: "workflow", label: "AI workflow" },
   { id: "experience", label: "Experience" },
-  { id: "projects", label: "Projects" },
-  { id: "resume", label: "Resume" },
-  { id: "skills", label: "Skills" },
-  { id: "certifications", label: "Certifications" },
   { id: "contact", label: "Contact" },
 ];
 
-export const aboutPoints = [
-  "I work at the intersection of ERP product delivery and backend engineering, building modules that support daily operations rather than isolated demos.",
-  "My experience includes contributing to the centralized Blue Planet ERP environment, where reliability, shared system thinking, and production awareness matter as much as feature delivery.",
-  "Alongside Python, PHP, and MySQL development, I have worked with Linux systems, server setup, port forwarding, and monitoring workflows that keep applications usable in real deployments.",
-  "I have also taken on client-facing responsibilities, translating operational needs into software changes and helping teams adopt better engineering habits such as Git-based workflows and Linux-first environments.",
+export const hero = {
+  headline: ["I build software with AI,", "and I check what it builds."],
+  intro:
+    "I'm Suswin, an Associate Software Developer in Coimbatore. At Zigma Global I lead the team moving our live ERP from PHP to Django and React. I also directed AI tools to build Konvo, a team chat app whose AI answers cite their sources.",
+};
+
+// The example under the headline. It shows a real Konvo rule with sample messages.
+export const citationCheck = {
+  question: "What did we decide about the release?",
+  reply: [
+    { text: "The release is on Thursday, and the notes go out at 5pm.", cites: 412 },
+    { text: "Arjun is moving presence to Redis first.", cites: 409 },
+    { text: "The budget is already approved.", cites: 977 },
+  ],
+  messagesTitle: "Messages the AI was given",
+  messages: [
+    {
+      id: 409,
+      author: "Arjun Mehta",
+      text: "Plan for Thursday's release: migrate presence to Redis, then ship threads v2.",
+    },
+    { id: 412, author: "Arjun Mehta", text: "Locked in. Release notes going out Thursday 5pm." },
+    { id: 415, author: "Kofi Mensah", text: "PR #482 is ready for review." },
+  ],
+  before: "A sample AI reply, citing messages by number. One of those messages was never given to it.",
+  after:
+    "Message 977 wasn't given to the AI, so Konvo removes that citation. The underline is added here to show which claim lost its source.",
+};
+
+// Each answer is written by hand. The numbers link to the section that backs it up.
+export const sources = {
+  1: { label: "Konvo", href: "#konvo" },
+  2: { label: "ERP migration", href: "#migration" },
+  3: { label: "AI workflow", href: "#workflow" },
+  4: { label: "Experience", href: "#experience" },
+};
+
+export const quickAnswers = {
+  title: "Ask about my work",
+  note: "Answers are written by me. Each number jumps to the part of this page that backs it up.",
+};
+
+export const questions = [
+  {
+    question: "What are you working on now?",
+    answer: [
+      {
+        text: "I'm leading the move of our live ERP from PHP and MySQL to Django, React and PostgreSQL.",
+        source: 2,
+      },
+      {
+        text: "It's in user acceptance testing now, with the full switch planned for early 2027.",
+        source: 2,
+      },
+    ],
+  },
+  {
+    question: "What have you built with AI?",
+    answer: [
+      { text: "Konvo, a team chat app. AI wrote most of the code.", source: 1 },
+      { text: "I defined what it should do, then reviewed, tested and ran it.", source: 3 },
+    ],
+  },
+  {
+    question: "Do you know what's under the hood?",
+    answer: [
+      {
+        text: "My day job since 2025 has been ERP work in PHP, Python and MySQL.",
+        source: 4,
+      },
+      {
+        text: "I built the engine that cut a month's salary generation for 50 records from 200 seconds to 15.",
+        source: 2,
+      },
+      {
+        text: "I've also set up Linux servers and monitoring, and brought Git into our workflow.",
+        source: 4,
+      },
+    ],
+  },
+  {
+    question: "What would you bring to an AI team?",
+    answer: [
+      { text: "A working product with AI features, built by directing AI tools.", source: 1 },
+      { text: "Experience with ERP modules that people use for daily operations.", source: 4 },
+    ],
+  },
 ];
 
-export const highlights = [
-  { value: "ERP", label: "Module ownership across operations" },
-  { value: "Blue Planet", label: "Centralized system contribution" },
-  { value: "Backend + Infra", label: "Delivery across app and system layers" },
-  { value: "Process", label: "Git, Linux, and migration initiatives" },
-];
+export const migration = {
+  title: "Moving a live ERP off PHP",
+  intro:
+    "I started pushing for this move as a junior developer. Now I lead the team doing it, and we're improving the features as we bring them across.",
+  before: { label: "Legacy system", items: ["PHP", "MySQL", "Web"] },
+  after: {
+    label: "New platform",
+    items: ["Django", "React", "PostgreSQL", "Web", "Mobile app", "Desktop app"],
+  },
+  // state is "done", "now" or "next". Update these after go-live.
+  stages: [
+    { name: "Rebuild", note: "New platform on Django and React", state: "done" },
+    { name: "User acceptance testing", note: "Users are trying it now", state: "now" },
+    { name: "Full switch", note: "Legacy system off, early 2027", state: "next" },
+  ],
+  work: [
+    "Lead the migration and guide the team through it",
+    "Improve existing features while moving them to the new stack",
+    "Introduced a Digital Adoption Platform to help users learn the system",
+    "Added several new add-ons to the product",
+  ],
+  results: {
+    title: "Attendance and salary, from minutes to seconds",
+    text: [
+      "I built the computation engine behind attendance and salary, first in PHP, then brought it to the new platform. It replaced a set of database procedures, functions and events, and fixed attendance for cross-shift work.",
+      "A backdated leave or a changed shift now updates everything that depends on it within seconds.",
+    ],
+    // seconds sets the bar length, label is what people read
+    measures: [
+      {
+        name: "Loading a month of attendance",
+        times: [
+          { when: "Before", records: "16 staff records", seconds: 300, label: "Not loaded after 300 s", isOpen: true },
+          { when: "Now", records: "72 staff records", seconds: 10, label: "Under 10 s" },
+        ],
+      },
+      {
+        name: "Generating salary for the month",
+        times: [
+          { when: "Before", records: "50 records", seconds: 200, label: "200 s" },
+          { when: "Now", records: "50 records", seconds: 15, label: "15 s" },
+        ],
+      },
+    ],
+  },
+};
+
+export const konvo = {
+  title: "Konvo, a team chat app with AI built in",
+  intro:
+    "Slack-style chat for companies that want to keep conversations on their own servers. It can run as a hosted service or a private install, and each workspace can switch AI off.",
+  mine: "Defined what it should do, reviewed the output, tested it and ran it.",
+  ai: "Wrote most of the code.",
+  screens: [
+    {
+      id: "ask",
+      label: "Ask",
+      src: "/konvo/ask-semantic.webp",
+      width: 1366,
+      height: 800,
+      alt: "Konvo's Ask screen answering a question about a launch schedule with two numbered sources",
+      caption: "Ask a question about your chats, then open the messages behind the answer. Demo data.",
+    },
+    {
+      id: "chat",
+      label: "Chat",
+      src: "/konvo/dm-dark.webp",
+      width: 1440,
+      height: 900,
+      alt: "A Konvo direct message in dark mode with suggested replies",
+      caption: "Direct messages with read ticks, quoted replies and suggested replies. Demo data.",
+    },
+    {
+      id: "mobile",
+      label: "Mobile",
+      src: "/konvo/mobile.webp",
+      width: 780,
+      height: 1560,
+      alt: "A Konvo channel on a phone, in the dark theme",
+      caption: "The same app on a phone. Demo data.",
+    },
+    {
+      id: "settings",
+      label: "AI settings",
+      src: "/konvo/ai-settings.webp",
+      width: 1366,
+      height: 800,
+      alt: "Konvo workspace AI settings with provider, API key and daily call limit",
+      caption: "Each company can use its own AI account and set a daily limit.",
+    },
+  ],
+  features: [
+    {
+      title: "Answers with sources",
+      text: "Catch up on a channel, summarise a thread or ask a question. Answers number the messages they came from, and citations the model invents are removed.",
+    },
+    {
+      title: "Search by meaning and keyword",
+      text: "Message embeddings in pgvector are merged with keyword results, so a question can match different wording.",
+    },
+    {
+      title: "Permission-aware AI",
+      text: "The model only receives messages the person asking could already open.",
+    },
+    {
+      title: "Choice of model",
+      text: "Works with Gemini, Anthropic, OpenAI-compatible APIs or a local model through Ollama. Company keys are stored encrypted.",
+    },
+    {
+      title: "Tested",
+      text: "More than 100 backend tests, run by GitHub Actions on every push against SQLite and PostgreSQL.",
+    },
+    {
+      title: "Sign-in",
+      text: "An email code or link, a passkey, or a QR code approved from your phone.",
+    },
+  ],
+  stack: [
+    "Django",
+    "Django Channels",
+    "PostgreSQL + pgvector",
+    "Redis",
+    "React",
+    "TypeScript",
+    "Docker",
+  ],
+  repo: "https://github.com/SIWNUS/konvo",
+  note: "I'm happy to walk you through it on a scheduled call.",
+};
+
+export const workflow = {
+  title: "How I work with AI",
+  intro: "The steps I followed for Konvo.",
+  steps: [
+    { name: "Define", who: "Me", text: "I decide what the software has to do." },
+    { name: "Generate", who: "AI", text: "AI tools write most of the code." },
+    { name: "Review", who: "Me", text: "I go through what comes back and push back on what's wrong." },
+    { name: "Test", who: "Me", text: "I check that it behaves. Automated tests run on every push." },
+    { name: "Run", who: "Me", text: "I start the whole stack, database included, and use it." },
+  ],
+};
 
 export const experiences = [
   {
-    role: "Junior Developer",
-    company: "Zigma Global",
-    period: "Current Role",
-    summary:
-      "Contributed to ERP modules and platform improvements supporting operational teams, while taking growing ownership over system reliability and engineering workflows.",
+    role: "Associate Software Developer",
+    company: "Zigma Global Environ Solutions",
+    period: "June 2026 to present",
     achievements: [
-      "Developed and supported ERP modules such as GRN/SRN, Attendance, and Payroll for day-to-day business operations.",
-      "Contributed to the centralization of the Blue Planet ERP system so multiple teams could work from a more consistent production setup.",
-      "Introduced Git and GitHub practices into the development workflow to improve collaboration, change tracking, and safer releases.",
-      "Advocated for Linux-based development and server environments to improve consistency between local work and deployed systems.",
-      "Handled server-oriented tasks including setup support, port forwarding, and operational troubleshooting where application delivery depended on infrastructure decisions.",
-      "Supported monitoring visibility with tools such as Zabbix to help surface operational issues earlier.",
-      "Pushed a Django migration initiative to modernize parts of the stack and create a clearer path for maintainable backend development.",
+      "Lead the team migrating our live ERP from PHP and MySQL to Django, React and PostgreSQL, with mobile and desktop apps.",
+      "Introduced a Digital Adoption Platform and several new add-ons.",
     ],
-    tags: ["Python", "PHP", "MySQL", "Linux", "Git", "Zabbix", "ERP"],
+  },
+  {
+    role: "Junior Developer",
+    company: "Zigma Global Environ Solutions",
+    period: "July 2025 to May 2026",
+    achievements: [
+      "Built ERP modules for GRN/SRN, attendance, payroll and reports.",
+      "Helped turn Blue Planet Biofuels' scattered ERP modules into one production system.",
+      "Was the point of contact for my modules, taking client requirements and fixing issues.",
+      "Brought in Git and GitHub, and led the move to Linux development environments.",
+      "Set up local servers with port forwarding for outside testing, and supported Zabbix monitoring.",
+    ],
   },
   {
     role: "Junior Developer Trainee",
-    company: "Zigma Global",
-    period: "Earlier Role",
-    summary:
-      "Built foundational product and backend knowledge through hands-on ERP work, internal tools, and close exposure to production-facing requirements.",
+    company: "Zigma Global Environ Solutions",
+    period: "April to June 2025",
     achievements: [
-      "Learned the ERP domain through real implementation work rather than isolated training exercises.",
-      "Supported backend features and issue resolution across PHP, Python, and MySQL-based workflows.",
-      "Worked with client-facing requirements and operational feedback loops, helping convert business pain points into actionable feature work.",
-      "Built confidence in Linux-based execution, deployment awareness, and production support responsibilities.",
+      "Learned the ERP workflows and helped build backend modules in PHP and MySQL.",
+      "Supported testing, debugging and data validation.",
     ],
-    tags: ["Backend", "ERP", "Client Communication", "Linux"],
-  },
-];
-
-export const projects = [
-  {
-    name: "Student Registration System",
-    category: "Academic / Web Application",
-    description:
-      "Built a registration workflow for handling student records with a focus on reliable CRUD operations, clean data storage, and straightforward administration.",
-    stack: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
-    link: "",
-  },
-  {
-    name: "PlasmaPS",
-    category: "Backend / Internal Tooling",
-    description:
-      "Created a Flask-based system backed by MySQL, emphasizing application structure, database integration, and practical backend delivery.",
-    stack: ["Flask", "Python", "MySQL"],
-    link: "",
   },
 ];
 
 export const skillGroups = [
   {
-    title: "Languages",
-    items: ["Python", "PHP", "JavaScript", "SQL"],
+    title: "AI, as used in Konvo",
+    items: ["Claude Code", "LLM APIs", "Retrieval with pgvector", "Cited answers"],
+  },
+  { title: "Languages", items: ["Python", "PHP", "JavaScript", "SQL"] },
+  { title: "Web and backend", items: ["Django", "Flask", "React", "REST APIs"] },
+  { title: "Data and systems", items: ["PostgreSQL", "MySQL", "Linux", "Docker", "Git", "Zabbix"] },
+];
+
+export const projects = [
+  {
+    name: "Student Registration System",
+    description: "A PHP and MySQL app for student records, with sign-in and tuned queries.",
+    link: "https://github.com/SIWNUS/Student_Registration_System",
   },
   {
-    title: "Frameworks",
-    items: ["Flask", "Django Migration", "REST-style Backend Development"],
-  },
-  {
-    title: "Tools",
-    items: ["Git", "GitHub", "Linux", "Zabbix", "MySQL", "Server Administration"],
-  },
-  {
-    title: "Concepts",
-    items: ["ERP Systems", "Backend Development", "APIs", "Production Support", "Process Improvement"],
+    name: "PlasmaPS",
+    description: "A Flask web app that uses MySQL through SQLAlchemy.",
+    link: "https://github.com/SIWNUS/PlasmaPS",
   },
 ];
 
-export const certifications = [
+export const background = [
+  { title: "LLM engineering course", detail: "In progress since April 2026" },
   {
-    title: "ITSMS ISO Internal Auditor",
-    issuer: "Bureau Veritas",
+    title: "B.E. Computer Science and Engineering",
+    detail: "Anna University Regional Campus, Tirunelveli. 2019 to 2023, CGPA 7.74",
   },
+  { title: "ITSMS ISO Internal Auditor", detail: "Bureau Veritas" },
 ];
 
-export const contactLinks = [
-  { label: "Email", value: profile.email, href: `mailto:${profile.email}` },
-  { label: "GitHub", value: "github.com/SIWNUS", href: profile.github },
-  {
-    label: "LinkedIn",
-    value: "linkedin.com/in/suswin-palaniswamy",
-    href: profile.linkedin,
-  },
-];
+export const contact = {
+  title: "Building AI into a real product?",
+  text: "Email is the quickest way to reach me.",
+};

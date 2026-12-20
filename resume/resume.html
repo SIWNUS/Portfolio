@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Suswin Palanisamy - Resume</title>
+<style>
+  @page { size: A4; margin: 10mm 14mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 9.7pt/1.36 "Segoe UI", Arial, sans-serif; color: #161616; }
+  h1 { font-size: 22pt; line-height: 1.1; }
+  .role { color: #1f5140; font-weight: 700; font-size: 11.5pt; }
+  .contact { margin-top: 4px; font-size: 9pt; color: #555047; }
+  a { color: inherit; text-decoration: none; }
+  h2 { font-size: 10.5pt; color: #161616; border-bottom: 1px solid #1f5140; margin: 11px 0 5px; padding-bottom: 2px; }
+  .row { display: flex; justify-content: space-between; gap: 12px; margin-top: 5px; }
+  .row b { font-size: 10.3pt; }
+  .when { white-space: nowrap; color: #555047; font-size: 9pt; }
+  ul { padding-left: 15px; }
+  li { margin-top: 1px; }
+  .skills p { margin-top: 2px; }
+</style>
+</head>
+<body>
+  <h1>Suswin Palanisamy</h1>
+  <p class="role">AI application developer</p>
+  <p class="contact">
+    Coimbatore, Tamil Nadu &middot; <a href="mailto:suswinpalaniswamy@gmail.com">suswinpalaniswamy@gmail.com</a> &middot; 8667414191<br>
+    <a href="https://suswin-portfolio.netlify.app/">suswin-portfolio.netlify.app</a> &middot;
+    <a href="https://www.linkedin.com/in/suswin-palaniswamy/">linkedin.com/in/suswin-palaniswamy</a> &middot;
+    <a href="https://github.com/SIWNUS">github.com/SIWNUS</a>
+  </p>
+
+  <h2>Summary</h2>
+  <p>Associate Software Developer leading the migration of a live ERP from PHP and MySQL to Django, React and PostgreSQL. Builds applications with AI tools, including a team chat product with cited AI answers, and reviews and tests what they produce.</p>
+
+  <h2>Experience</h2>
+  <div class="row"><b>Associate Software Developer, Zigma Global Environ Solutions</b><span class="when">June 2026 &ndash; Present</span></div>
+  <ul>
+    <li>Lead and guide the team migrating our live ERP from PHP and MySQL to Django, React and PostgreSQL, with web, mobile and desktop apps. In user acceptance testing.</li>
+    <li>Improve existing features while moving them to the new stack.</li>
+    <li>Introduced a Digital Adoption Platform and several new add-ons.</li>
+  </ul>
+  <div class="row"><b>Junior Developer, Zigma Global Environ Solutions</b><span class="when">July 2025 &ndash; May 2026</span></div>
+  <ul>
+    <li>Built ERP modules for GRN/SRN, attendance, payroll and reports, used in procurement and daily operations.</li>
+    <li>Helped turn Blue Planet Biofuels' scattered ERP modules into one production system.</li>
+    <li>Was the point of contact for my modules, taking client requirements and resolving issues.</li>
+    <li>Brought in Git and GitHub, and led the move to Linux development environments.</li>
+    <li>Set up local servers with port forwarding for outside testing, and supported Zabbix monitoring.</li>
+    <li>Started the push to move from legacy PHP to Django and React.</li>
+  </ul>
+  <div class="row"><b>Junior Developer Trainee, Zigma Global Environ Solutions</b><span class="when">April &ndash; June 2025</span></div>
+  <ul>
+    <li>Learned ERP workflows and helped build backend modules in PHP and MySQL; testing, debugging and data validation.</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <div class="row"><b>Attendance and salary computation engine, Zigma Global</b><span class="when">PHP, then the new platform</span></div>
+  <ul>
+    <li>Replaced database procedures, functions and events, and fixed cross-shift attendance. Backdated changes update in seconds.</li>
+    <li>A month of attendance: 72 staff records load in under 10 s, where 16 had not loaded after 300 s. A month's salary for 50 records: 200 s down to 15 s.</li>
+  </ul>
+  <div class="row"><span><b>Konvo: team chat with AI built in</b> (<a href="https://github.com/SIWNUS/konvo">github.com/SIWNUS/konvo</a>)</span><span class="when">Django, React, PostgreSQL, Redis, Docker</span></div>
+  <ul>
+    <li>AI wrote most of the code; I defined what it should do, then reviewed, tested and ran it.</li>
+    <li>Answers cite their source messages, search combines meaning (pgvector) and keywords, and the model only sees chats the user can open.</li>
+    <li>Works with Gemini, Anthropic, OpenAI-compatible APIs or Ollama. More than 100 backend tests run on every push.</li>
+  </ul>
+  <div class="row"><span><b>Student Registration System:</b> student records app with sign-in and tuned queries</span><span class="when">PHP, MySQL</span></div>
+  <div class="row"><span><b>PlasmaPS:</b> web application with an ORM-backed database</span><span class="when">Flask, MySQL, SQLAlchemy</span></div>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <p><b>AI, as used in Konvo:</b> Claude Code, LLM APIs, retrieval with pgvector, cited answers</p>
+    <p><b>Languages:</b> Python, PHP, JavaScript, SQL</p>
+    <p><b>Web and backend:</b> Django, Flask, React, REST APIs</p>
+    <p><b>Data and systems:</b> PostgreSQL, MySQL, Linux, Docker, Git, Zabbix</p>
+  </div>
+
+  <h2>Education and certification</h2>
+  <div class="row"><b>B.E. Computer Science and Engineering</b><span class="when">2019 &ndash; 2023</span></div>
+  <p>Anna University Regional Campus, Tirunelveli. CGPA 7.74.</p>
+  <p>ITSMS ISO Internal Auditor, Bureau Veritas. LLM engineering course, in progress since April 2026.</p>
+</body>
+</html>

@@ -5,18 +5,29 @@ export function ThemeToggle({ theme, onToggle }) {
     <button
       type="button"
       onClick={onToggle}
-      className="inline-flex items-center gap-3 rounded-full border border-border/70 bg-surface/80 px-3 py-2 text-xs font-semibold uppercase tracking-[0.24em] text-text transition hover:border-accent/50 hover:text-accent"
+      className="flex h-11 w-11 items-center justify-center rounded-lg text-muted transition-colors hover:text-text"
       aria-label={`Switch to ${isDark ? "light" : "dark"} theme`}
-      aria-pressed={isDark}
     >
-      <span>{isDark ? "Dark" : "Light"}</span>
-      <span className="relative block h-5 w-10 rounded-full bg-canvas ring-1 ring-inset ring-border/80">
-        <span
-          className={`absolute top-0.5 h-4 w-4 rounded-full bg-accent transition-transform ${
-            isDark ? "translate-x-5" : "translate-x-0.5"
-          }`}
-        />
-      </span>
+      <svg
+        viewBox="0 0 24 24"
+        width="20"
+        height="20"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        {isDark ? (
+          <>
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </>
+        ) : (
+          <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+        )}
+      </svg>
     </button>
   );
 }
