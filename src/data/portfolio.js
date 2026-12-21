@@ -6,7 +6,7 @@ export const profile = {
   email: "suswinpalaniswamy@gmail.com",
   github: "https://github.com/SIWNUS",
   linkedin: "https://www.linkedin.com/in/suswin-palaniswamy/",
-  resume: "/docs/Suswin's_Resume.pdf",
+  resume: "/docs/Suswin's_Resume.pdf?v=2026-12-21",
   resumeFileName: "Suswin_Palaniswamy_Resume.pdf",
 };
 
