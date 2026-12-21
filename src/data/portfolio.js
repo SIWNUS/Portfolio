@@ -6,7 +6,7 @@ export const profile = {
   email: "suswinpalaniswamy@gmail.com",
   github: "https://github.com/SIWNUS",
   linkedin: "https://www.linkedin.com/in/suswin-palaniswamy/",
-  resume: "/docs/Suswin's_Resume.pdf?v=2026-12-21c",
+  resume: "/docs/Suswin's_Resume.pdf?v=2026-12-21d",
   resumeFileName: "Suswin_Palaniswamy_Resume.pdf",
 };
 
@@ -126,7 +126,7 @@ export const migration = {
     "Lead the migration and guide the team through it",
     "Set it up from day one with Podman containers and a CI/CD pipeline to our UAT server, so building and releasing stay simple and scale as more modules move over",
     "Built the Windows and Linux desktop apps with Electron and the Android app with Capacitor",
-    "Added a slider CAPTCHA to protect sign-in",
+    "Secured sign-in: direct sign-in calls to the backend are rejected, so people must sign in through the app, behind a slider CAPTCHA that makes a new puzzle and token every time",
     "Testing OCR with the Gemini API",
     "Improve existing features while moving them to the new stack",
     "Introduced a Digital Adoption Platform to help users learn the system",
@@ -261,7 +261,8 @@ export const experiences = [
     achievements: [
       "Lead the team migrating our live ERP from PHP and MySQL to Django, React and PostgreSQL, with mobile and desktop apps.",
       "Set up Podman containers and a CI/CD pipeline to the UAT server from the start, keeping development and deployment simple and scalable.",
-      "Built the Windows and Linux desktop apps with Electron and the Android app with Capacitor, added a slider CAPTCHA to protect sign-in, and am testing OCR with the Gemini API.",
+      "Built the Windows and Linux desktop apps with Electron and the Android app with Capacitor, and am testing OCR with the Gemini API.",
+      "Secured sign-in: direct backend sign-ins are rejected, and a slider CAPTCHA issues a new puzzle and token each time.",
       "Introduced a Digital Adoption Platform and several new add-ons.",
     ],
   },
