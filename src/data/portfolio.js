@@ -6,7 +6,7 @@ export const profile = {
   email: "suswinpalaniswamy@gmail.com",
   github: "https://github.com/SIWNUS",
   linkedin: "https://www.linkedin.com/in/suswin-palaniswamy/",
-  resume: "/docs/Suswin's_Resume.pdf?v=2026-12-21",
+  resume: "/docs/Suswin's_Resume.pdf?v=2026-12-21b",
   resumeFileName: "Suswin_Palaniswamy_Resume.pdf",
 };
 
@@ -124,6 +124,7 @@ export const migration = {
   ],
   work: [
     "Lead the migration and guide the team through it",
+    "Set it up from day one with Podman containers and a CI/CD pipeline to our UAT server, so building and releasing stay simple and scale as more modules move over",
     "Improve existing features while moving them to the new stack",
     "Introduced a Digital Adoption Platform to help users learn the system",
     "Added several new add-ons to the product",
@@ -256,6 +257,7 @@ export const experiences = [
     period: "June 2026 to present",
     achievements: [
       "Lead the team migrating our live ERP from PHP and MySQL to Django, React and PostgreSQL, with mobile and desktop apps.",
+      "Set up Podman containers and a CI/CD pipeline to the UAT server from the start, keeping development and deployment simple and scalable.",
       "Introduced a Digital Adoption Platform and several new add-ons.",
     ],
   },
@@ -289,7 +291,7 @@ export const skillGroups = [
   },
   { title: "Languages", items: ["Python", "PHP", "JavaScript", "TypeScript", "SQL"] },
   { title: "Web and backend", items: ["Django", "Flask", "React", "REST APIs"] },
-  { title: "Data and systems", items: ["PostgreSQL", "MySQL", "Linux", "Docker", "Git", "Zabbix"] },
+  { title: "Data and systems", items: ["PostgreSQL", "MySQL", "Linux", "Docker", "Podman", "CI/CD", "Git", "Zabbix"] },
 ];
 
 export const projects = [
