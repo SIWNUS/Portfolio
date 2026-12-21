@@ -284,15 +284,21 @@ export const experiences = [
 
 export const skillGroups = [
   {
-    title: "AI, as used in Konvo",
-    items: ["Claude Code", "LLM APIs", "Retrieval with pgvector", "Cited answers"],
+    title: "AI, as used in Konvo and relay-handoff",
+    items: ["Claude Code", "LLM APIs", "MCP servers", "Retrieval with pgvector", "Cited answers"],
   },
-  { title: "Languages", items: ["Python", "PHP", "JavaScript", "SQL"] },
+  { title: "Languages", items: ["Python", "PHP", "JavaScript", "TypeScript", "SQL"] },
   { title: "Web and backend", items: ["Django", "Flask", "React", "REST APIs"] },
   { title: "Data and systems", items: ["PostgreSQL", "MySQL", "Linux", "Docker", "Git", "Zabbix"] },
 ];
 
 export const projects = [
+  {
+    name: "relay-handoff (in testing)",
+    description:
+      "An open-source Claude Code add-on in TypeScript. It saves work between sessions, asks before risky actions and stops runaway tasks. My own benchmark found no saving on small tasks, so its agents only step in on larger ones, which I'm testing now.",
+    link: "https://github.com/SIWNUS/relay-handoff",
+  },
   {
     name: "Student Registration System",
     description: "A PHP and MySQL app for student records, with sign-in and tuned queries.",

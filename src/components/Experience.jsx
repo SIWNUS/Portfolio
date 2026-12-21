@@ -47,7 +47,7 @@ export function Experience() {
             </ul>
           </div>
           <div>
-            <h3 className="text-2xl tracking-tight">Earlier projects</h3>
+            <h3 className="text-2xl tracking-tight">Other projects</h3>
             <ul className="mt-5 space-y-4">
               {projects.map((project) => (
                 <li key={project.name}>
