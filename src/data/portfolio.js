@@ -296,7 +296,6 @@ export const projects = [
   {
     name: "Student Registration System",
     description: "A PHP and MySQL app for student records, with sign-in and tuned queries.",
-    link: "https://github.com/SIWNUS/Student_Registration_System",
   },
   {
     name: "PlasmaPS",

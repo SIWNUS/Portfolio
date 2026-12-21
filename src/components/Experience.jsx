@@ -51,9 +51,13 @@ export function Experience() {
             <ul className="mt-5 space-y-4">
               {projects.map((project) => (
                 <li key={project.name}>
-                  <a href={project.link} target="_blank" rel="noreferrer" className="link font-semibold">
-                    {project.name}
-                  </a>
+                  {project.link ? (
+                    <a href={project.link} target="_blank" rel="noreferrer" className="link font-semibold">
+                      {project.name}
+                    </a>
+                  ) : (
+                    <span className="font-semibold">{project.name}</span>
+                  )}
                   <p className="text-muted">{project.description}</p>
                 </li>
               ))}
