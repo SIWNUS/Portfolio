@@ -299,14 +299,6 @@ export const projects = [
       "An open-source Claude Code add-on in TypeScript. It saves work between sessions, asks before risky actions and stops runaway tasks. My own benchmark found no saving on small tasks, so its agents only step in on larger ones, which I'm testing now.",
     link: "https://github.com/SIWNUS/relay-handoff",
   },
-  {
-    name: "Student Registration System",
-    description: "A PHP and MySQL app for student records, with sign-in and tuned queries.",
-  },
-  {
-    name: "PlasmaPS",
-    description: "A Flask web app that uses MySQL through SQLAlchemy.",
-  },
 ];
 
 export const background = [
