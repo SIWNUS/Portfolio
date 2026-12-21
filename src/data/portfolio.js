@@ -300,7 +300,6 @@ export const projects = [
   {
     name: "PlasmaPS",
     description: "A Flask web app that uses MySQL through SQLAlchemy.",
-    link: "https://github.com/SIWNUS/PlasmaPS",
   },
 ];
 
